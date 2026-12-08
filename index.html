@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Christmas - Tổng hợp 3 giao diện</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #101820;
+            color: white;
+        }
+
+        header {
+            text-align: center;
+            padding: 20px;
+            background: #b30000;
+        }
+
+        header h1 {
+            margin-bottom: 15px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        button {
+            padding: 12px 22px;
+            border: none;
+            border-radius: 8px;
+            background: white;
+            color: #b30000;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #ffd700;
+        }
+
+        iframe {
+            width: 100%;
+            height: calc(100vh - 135px);
+            border: none;
+            display: block;
+            background: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>🎄 CHRISTMAS WORLD 🎄</h1>
+
+        <nav>
+            <button onclick="moTrang('1.html')">
+                Christmas
+            </button>
+
+            <button onclick="moTrang('2.html')">
+                Grand Luxury Tree
+            </button>
+
+            <button onclick="moTrang('3.html')">
+                Magic Christmas
+            </button>
+        </nav>
+    </header>
+
+    <iframe id="noidung" src="1.html"></iframe>
+
+    <script>
+        function moTrang(tenFile) {
+            document.getElementById("noidung").src = tenFile;
+        }
+    </script>
+
+</body>
+</html>
